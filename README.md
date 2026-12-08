@@ -41,6 +41,15 @@ A DBSCAN-Based Automation for Speech Onset Detection and Voice Activity Detectio
 
 <br/>
 
+<p align="center">
+  <a href="https://psi-agent.dev/grinder" aria-label="Get Grinder on PSI">
+    <picture>
+      <source media="(max-width: 560px)" srcset="resources/grinder-product-banner-mobile.png">
+      <img src="resources/grinder-product-banner.png" alt="Grinder — Automatic boundaries. Zero manual coding. Drop in audio for hands-free tiers and transcripts locally." width="1200" height="280">
+    </picture>
+  </a>
+</p>
+
 # Features
 
 Praditor is a **speech onset detector** that automatically finds boundaries between silence and sound. It supports two detection modes and generates output in `.TextGrid` format — ready for use in Praat.
