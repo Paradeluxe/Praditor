@@ -45,7 +45,7 @@ Praditor
   <a href="https://psi-agent.dev/grinder" aria-label="Download Grinder on PSI">
     <picture>
       <source media="(max-width: 560px)" srcset="resources/grinder-product-banner-mobile.png">
-      <img src="resources/grinder-product-banner.png" alt="Grinder — Zero tuning. One-click auto run. Skip 18 manual sliders. Auto speech tiers and transcripts, locally.">
+      <img src="resources/grinder-product-banner.png" alt="Grinder — Zero tuning. One-click auto run. Skip 18 parameters. Speech tiers and transcripts, locally.">
     </picture>
   </a>
 </p>
